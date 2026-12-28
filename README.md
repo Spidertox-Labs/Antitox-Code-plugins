@@ -1,7 +1,9 @@
-# Intelli plugins
+# AntiTox Code plugins
 
-Plugins for [Intelli](https://github.com/spidertox/Intelli). Intelli adds this repository to
-**Settings → Custom Intelli Plugins → Repositories** by default (once; add `spidertox/Intelli-plugins` again
+*(Formerly Intelli plugins)*
+
+Plugins for [AntiTox Code](https://github.com/spidertox/AntiTox-Code) *(formerly Intelli AI)* and [AntiTox Code for VS Code](https://github.com/spidertox/AntiTox-Code-vscode-extension). The app adds this repository to
+**Settings → Custom Intelli Plugins → Repositories** by default (once; add `spidertox/AntiTox-Code-plugins` again
 there if you removed it). Install a plugin from the list; updates show up there when a plugin's version goes up.
 
 | Plugin | What it is |
