@@ -34,7 +34,7 @@ terminal, download the scripts:
 ```sh
 mkdir -p $PREFIX/share/intelli-rea && cd $PREFIX/share/intelli-rea
 for f in files.json rea-setup.sh rea-mcp rea-shell rea-filter.mjs groups.default.json; do
-  curl -fsSLO https://raw.githubusercontent.com/spidertox/Intelli-plugins/main/rea/skills/rea/scripts/$f
+  curl -fsSLO https://raw.githubusercontent.com/Spidertox-Labs/Antitox-Code-plugins/main/rea/skills/rea/scripts/$f
 done
 ```
 

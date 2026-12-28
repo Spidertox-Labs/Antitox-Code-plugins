@@ -31,7 +31,7 @@ The script ships with this skill: `scripts/android-setup.sh` in this skill's det
 ```sh
 mkdir -p $PREFIX/share/intelli-android && cd $PREFIX/share/intelli-android
 for f in files.json android-setup.sh adev adev-new; do
-  curl -fsSLO https://raw.githubusercontent.com/spidertox/Intelli-plugins/main/android-dev/skills/android-dev/scripts/$f
+  curl -fsSLO https://raw.githubusercontent.com/Spidertox-Labs/Antitox-Code-plugins/main/android-dev/skills/android-dev/scripts/$f
 done
 ```
 
