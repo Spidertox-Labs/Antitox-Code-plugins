@@ -196,7 +196,7 @@ activate_jadx() {
         || die "Cannot activate $1"
 }
 
-# Setup 1.1.0 and earlier installed versioned files only. Never choose an arbitrary glob match.
+# Setup 1.1.2 and earlier installed versioned files only. Never choose an arbitrary glob match.
 migrate_jadx() {
     local asset
     for asset in "$@"; do
