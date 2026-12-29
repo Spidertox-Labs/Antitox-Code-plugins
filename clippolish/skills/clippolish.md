@@ -110,4 +110,7 @@ overview.
    saved. For mp4, `export_options` lists the resolutions (with their real size: names only fix the short side, so
    4K of a 21:9 or tall phone video is bigger than 3840x2160) and the frame rates this phone's video encoder makes
    (`supported_fps`). Ones it refuses in normal mode (`experimental_fps`, e.g. 4K 60 on a 4K 30 phone) need
+   `experimental=true`, export slower and may be refused: only use them when the user asks, and say so. For mp4, `export_options` lists the resolutions (with their real size: names only fix the short side, so
+   4K of a 21:9 or tall phone video is bigger than 3840x2160) and the frame rates this phone's video encoder makes
+   (`supported_fps`). Ones it refuses in normal mode (`experimental_fps`, e.g. 4K 60 on a 4K 30 phone) need
    `experimental=true`, export slower and may be refused: only use them when the user asks, and say so.
