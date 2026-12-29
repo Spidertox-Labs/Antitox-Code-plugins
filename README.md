@@ -36,6 +36,8 @@ The app does not ship any of this: **Settings → REA → Get setup files** down
 `raw.githubusercontent.com/<repo>/<branch>/rea/skills/rea/scripts/`) into `$PREFIX/share/intelli-rea/`, and every
 install button runs `rea-setup.sh <step>`. Agents using the skill run the same script from the installed plugin.
 
+See the [REA dependency update guide](rea/UPDATING.md) before changing tool versions or installation paths.
+
 ### Releasing a change
 
 1. Change the files.
